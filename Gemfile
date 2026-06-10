@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-gem 'rails', '3.2.13'
+gem 'rails', '6.0.6.1'
 gem 'heroku'
 gem 'bootstrap-sass'
 gem 'bcrypt-ruby', '3.0.1'
